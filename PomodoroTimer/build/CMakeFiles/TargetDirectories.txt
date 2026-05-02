@@ -1,0 +1,5 @@
+/Users/manitbhatia/Documents/coding ki choding/c++ pbl/PomodoroTimer/build/CMakeFiles/PomodoroTimer.dir
+/Users/manitbhatia/Documents/coding ki choding/c++ pbl/PomodoroTimer/build/CMakeFiles/edit_cache.dir
+/Users/manitbhatia/Documents/coding ki choding/c++ pbl/PomodoroTimer/build/CMakeFiles/rebuild_cache.dir
+/Users/manitbhatia/Documents/coding ki choding/c++ pbl/PomodoroTimer/build/CMakeFiles/PomodoroTimer_autogen_timestamp_deps.dir
+/Users/manitbhatia/Documents/coding ki choding/c++ pbl/PomodoroTimer/build/CMakeFiles/PomodoroTimer_autogen.dir

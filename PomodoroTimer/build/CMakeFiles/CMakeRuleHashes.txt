@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+244765ac9da1fa5048d8c52622e4aa42 CMakeFiles/PomodoroTimer_autogen
+52dfa935bb6c8e73c761a9cde27e3b00 PomodoroTimer_autogen/timestamp
